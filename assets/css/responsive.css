@@ -1,0 +1,222 @@
+/* All desktop. */
+@media (min-width: 768px) and (max-width: 1500px) {
+   h1 {font-size: 45px;}
+   h2 {font-size: 38px;}
+   h3 {font-size: 28px;}
+   h4 {font-size: 24px;}
+   h5 {font-size: 18px;}
+   h6 {font-size: 14px;}
+   body {
+      font-size: 14px;
+   }
+
+   /* header */
+   .header-top {
+      font-size: 12px;
+   }
+   .humberger-bar {
+      top: auto;
+      bottom: 25px;
+      transform: none;
+   }
+   .circle-icon, .mainmenu li a {
+      font-size: 13px;
+   }
+   .ml-md-20{
+      margin-left: 20px;
+   }
+   /* app */
+   .app-list-count {
+      font-size: 12px;
+   }
+   .size-list p {
+      font-size: 10px;
+   }
+   .site-btn {
+      font-size: 11px;
+   }
+   .fabric-list li span {
+      font-size: 10px;
+   }
+   .fabric-img {
+      height: 4.5em;
+   }
+   /* .app-list-fabric {
+      height: 13.9em;
+   } */
+   .app-list-title {
+      font-size: 12px;
+   }
+   /* thankyou */
+   .social-link li a {
+      font-size: 20px;
+   }
+   .app-thankyou p {
+      font-size: 18px;
+   }
+}
+
+/* Normal desktop :1200px. */
+@media (min-width: 1200px) and (max-width: 1500px) {
+   .container {
+      max-width: 1100px;
+   }
+}
+
+/* Normal desktop :992px. */
+@media (min-width: 992px) and (max-width: 1199px) {
+   .container {
+      max-width: 990px;
+   }
+   h3 {
+      font-size: 26px;
+   }
+}
+
+/* Tablet desktop :768px. */
+@media (min-width: 768px) and (max-width: 991px) {
+   .container {
+      max-width: 730px;
+   }
+   h3 {font-size: 25px;}
+   .header-top {
+      font-size: 10px;
+   }
+   .size-list p {
+      font-size: 9px;
+   }
+   .ml-md-0{
+      margin-left: 0px;
+   }
+   /* popup */
+   .popup-bx {
+      width: 50%;
+   }
+}
+
+/* small mobile :320px. */
+@media (max-width: 767px) {
+   h1 {font-size: 32px;}
+   h2 {font-size: 24px;}
+   h3 {font-size: 22px;}
+   h4 {font-size: 20px;}
+   h5 {font-size: 18px;}
+   h6 {font-size: 13px;}
+   body {
+      font-size: 14px;
+   }
+
+   .nice-select, input, textarea {
+      padding: 1em;
+      padding-left: 1.2em;
+   }
+
+   /* header area */
+   .logo {
+      width: 30%;
+   }
+   .header-area.sticky .logo {
+      width: 28%;
+   }
+
+   /* popup */
+   .popup-bx {
+      width: 80%;
+      padding: 9% 4%;
+   }
+   .popup-bx > i {
+      font-size: 1.1em;
+   }
+
+   /* HEADER */
+   .header-top{
+      display: none;
+   }
+   .submenu {
+      position: relative;
+      top: 0;
+      padding: 0px !important;
+      width: 100%;
+      opacity: 1;
+      pointer-events: all;
+      max-height: 0;
+      overflow: hidden;
+      border-left: 3px solid var(--theme-color);
+      box-shadow: 0 0;
+   }
+
+   /* app */
+   .mt-xs-0{
+      margin-top: 0;
+   }
+   .ml-xs-0{
+      margin-left: 0;
+   }
+   .mr-xs-0{
+      margin-right: 0;
+   }
+   .mt-xs-0{
+      margin-top: 0;
+   }
+   .mb-xs-0{
+      margin-bottom: 0;
+   }
+   .section-content {
+      text-align: center;
+   }
+   .breadcrumb {
+      font-size: 10px;
+      justify-content: center;
+   }
+   .circle-icon {
+      font-size: 15px;
+   }
+   .app-list-count {
+      font-size: 10px;
+   }
+   .size-list p {
+      font-size: 10px;
+   }
+   .site-btn {
+      font-size: 11px;
+   }
+   .fabric-list li span {
+      font-size: 10px;
+   }
+   .popup-preview img {
+      max-width: 100px;
+   }
+   .app-area::after {
+      width: 40%;
+   }
+   .fabric-img {
+      height: 4.5em;
+   }
+   /* .app-list-fabric {
+      height: 14em;
+   } */
+   .app-list-title {
+      font-size: 10px;
+   }
+   .app-main, .app-contact{
+      padding: 1.5em;
+   }
+   /* thankyou */
+   .app-thankyou p {
+      font-size: 16px;
+    }
+    .social-wrap > h6 {
+      font-size: 16px;
+    }
+    .social-link li a {
+      font-size: 16px;
+   }
+}
+
+/* Large Mobile :480px. */
+@media only screen and (min-width: 480px) and (max-width: 767px) {
+   .container {
+      max-width: 350px;
+   }
+}
+
